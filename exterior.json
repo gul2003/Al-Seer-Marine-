@@ -334,12 +334,14 @@
          "height":102,
          "id":5,
          "name":"exit-to-lobby",
+         "offsetx":-64,
+         "offsety":-64,
          "opacity":1,
          "properties":[
                 {
                  "name":"exitSceneUrl",
                  "type":"string",
-                 "value":"lobby.json#start-from\nexterior"
+                 "value":"lobby.json#start-from-exterior"
                 }],
          "type":"tilelayer",
          "visible":true,

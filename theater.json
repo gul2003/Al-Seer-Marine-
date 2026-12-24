@@ -343,7 +343,7 @@
                 {
                  "name":"exitSceneUrl",
                  "type":"string",
-                 "value":"lobby.json#start-from\ntheater"
+                 "value":"lobby.json#start-from-theater"
                 }],
          "type":"tilelayer",
          "visible":true,

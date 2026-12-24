@@ -343,7 +343,7 @@
                 {
                  "name":"exitSceneUrl",
                  "type":"string",
-                 "value":"lobby.json#start-from\noffice2"
+                 "value":"lobby.json#start-from-office2"
                 }],
          "type":"tilelayer",
          "visible":true,

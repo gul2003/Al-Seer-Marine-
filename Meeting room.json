@@ -343,7 +343,7 @@
                 {
                  "name":"exitSceneUrl",
                  "type":"string",
-                 "value":"lobby.json#start-from\nmeeting"
+                 "value":"lobby.json#start-from-meeting"
                 }],
          "type":"tilelayer",
          "visible":true,
